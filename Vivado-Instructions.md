@@ -1,6 +1,8 @@
 Welcome to the tcnj_ic2 wiki!
 
 # Instructions for Creating the Project in Vivado
+_Instructions based on Vivado WebPACK version 2016.3_
+
 1. Clone the github repository.
 2. Open Vivado and create a new project
 3. Continue through the options, creating a name for your project and selecting it as an "RTL project."
