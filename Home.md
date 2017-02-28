@@ -19,13 +19,12 @@ Welcome to the tcnj_ic2 wiki!
 
 # Running a Behavioral Simulation
 1. In the "Sources" window, right click the "sim_1" directory and select "Add sources..."
-![Add Sources](https://drive.google.com/open?id=0B2CW6eVvN2xiS2Z0MmdKQ0pjd1E)
 2. Select "add files" and add tcnj_ic2/dv/tb/chip_test.v
-3. Select "add files", navigate to tcnj_ic2/dv/hex, set view to all files, add walking.hex
-add tcnj_ic2/dv/wcfg/chip
-add more files, navigate to tcnj_ic2/dv/tb/rom/ and add all files
-Go to simulation settings
-click simulation tab, set simulation runtime to 8ms
-run behavioral simulation
+3. Select "add files," navigate to tcnj_ic2/dv/hex, set view to all files, and add walking.hex
+4. Select "add files" and add tcnj_ic2/dv/wcfg/chip_test_behav.wcfg
+5. Select "add files," navigate to tcnj_ic2/dv/tb/rom/ and add all files.
+6. In the menu along the left-hand side of the GUI, under the "Simulation" section, go to "Simulation Settings."
+7. In the "Simulation" tab, set xsim.simulate.runtime to 8ms. Hit "OK."
+8. Under the "Simulation" section, select "Run Simulation" and choose "Run Behavioral Simulation"
 
 
