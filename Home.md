@@ -1,7 +1,31 @@
 Welcome to the tcnj_ic2 wiki!
 
 # Instructions for Creating the Project in Vivado
-1. Clone the github repository
-2. Start a new Vivado project
-3. Add all necessary files
-4. Run simulation or synthesis/implementation/generate bitstream
+1. Clone the github repository.
+2. Open Vivado and create a new project
+3. Continue through the options, creating a name for your project and selecting it as an "RTL project."
+4. In the "Add Sources" window click "add files" and navigate to the tcnj_ic2/ directory where the github repo was cloned. Add all files in tcnj_ic2/rtl/ and all files in tcnj_ic2/core/
+5. In "Add Constraints" click "add files" and add all .xdc files in tcnj_ic2/synth/
+6. In "default part" select the xc7a100tcsg324-1 part.
+7. Finish creating the project.
+
+## Generating the bitstream and programming a device
+1. In the menu along the left-hand side of the GUI, under the "Program and Debug" section, open "Bitstream settings" and click the [...] button to the right of "tcl.pre." Add tcnj_ic2/prehook.tcl. Hit the "OK" button to save this setting.
+2. Under the "Program and Debug" section select "Generate Bitstream." If Synthesis and Implementation need to be run first, allow it.
+3. Connect the Digilent Nexys 4 DDR device to your computer via USB.
+4. After the bitstream has been successfully generated, select to "Open Hardware Manager"
+5. Select "Open Target" and "Auto Connect" to connect to the device.
+6. Select "Program Device"
+
+# Running a Behavioral Simulation
+1. In the "Sources" window, right click the "sim_1" directory and select "Add sources..."
+![Add Sources](https://drive.google.com/open?id=0B2CW6eVvN2xiS2Z0MmdKQ0pjd1E)
+2. Select "add files" and add tcnj_ic2/dv/tb/chip_test.v
+3. Select "add files", navigate to tcnj_ic2/dv/hex, set view to all files, add walking.hex
+add tcnj_ic2/dv/wcfg/chip
+add more files, navigate to tcnj_ic2/dv/tb/rom/ and add all files
+Go to simulation settings
+click simulation tab, set simulation runtime to 8ms
+run behavioral simulation
+
+
