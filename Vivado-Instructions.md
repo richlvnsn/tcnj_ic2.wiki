@@ -12,7 +12,7 @@ _Instructions based on Vivado WebPACK version 2016.3_
 7. Finish creating the project.
 
 ## Generating the bitstream and programming a device
-1. In the menu along the left-hand side of the GUI, under the "Program and Debug" section, open "Bitstream settings" and click the [...] button to the right of "tcl.pre." Add tcnj_ic2/prehook.tcl. Hit the "OK" button to save this setting.
+1. In the menu along the left-hand side of the GUI, under the "Program and Debug" section, open "Bitstream settings" and click the [...] button to the right of "tcl.pre." Add tcnj_ic2/synth/prehook.tcl. Hit the "OK" button to save this setting.
 ![Bitstream Settings](https://raw.githubusercontent.com/richlvnsn/tcnj_ic2/master/docs/tutorial/bitstream_prehook.png)
 2. Under the "Program and Debug" section select "Generate Bitstream." If Synthesis and Implementation need to be run first, allow it.
 3. Connect the Digilent Nexys 4 DDR device to your computer via USB.
