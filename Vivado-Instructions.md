@@ -6,7 +6,7 @@ _Instructions based on Vivado WebPACK version 2016.3_
 1. Clone the github repository.
 2. Open Vivado and create a new project
 3. Continue through the options, creating a name for your project and selecting it as an "RTL project."
-4. In the "Add Sources" window click "add files" and navigate to the tcnj_ic2/ directory where the github repo was cloned. Add all files in tcnj_ic2/rtl/ and all files in tcnj_ic2/core/
+4. In the "Add Sources" window click "add files" and navigate to the tcnj_ic2/ directory where the github repo was cloned. Add all files in tcnj_ic2/rtl/ and all files in tcnj_ic2/core/. Make sure to leave the "Copy sources into project" checkbox unchecked if you plan to keep the project in sync with the github repository.
 5. In "Add Constraints" click "add files" and add all .xdc files in tcnj_ic2/synth/
 6. In "default part" select the xc7a100tcsg324-1 part.
 7. Finish creating the project.
