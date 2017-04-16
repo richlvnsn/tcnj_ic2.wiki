@@ -20,6 +20,9 @@ _Instructions based on Vivado WebPACK version 2016.3_
 5. Select "Open Target" and "Auto Connect" to connect to the device.
 6. Select "Program Device"
 
+Additional instructions for optionally programming the EEPROM on-board the Nexys 4 can be found here under "Programming the Nexys4-DDR using Quad SPI": https://reference.digilentinc.com/learn/programmable-logic/tutorials/nexys-4-ddr-programming-guide/start
+This allows the FPGA to load the design immediately on startup rather than requiring it to be manually programmed every time it is powered on.
+
 # Running a Behavioral Simulation
 1. In the "Sources" window, right click the "sim_1" directory and select "Add sources..."
 ![Add Simulation Sources](https://raw.githubusercontent.com/richlvnsn/tcnj_ic2/master/docs/tutorial/Add_Sim_Sources.png)
